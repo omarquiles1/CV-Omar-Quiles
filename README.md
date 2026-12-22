@@ -32,7 +32,7 @@
     Oviedo, Asturias, Spain \ \textbar\ \ 
     (+34) 677 35 41 99 \ \textbar\ \ 
     \href{mailto:quilesgo05@gmail.com}{\color{primary}quilesgo05@gmail.com} \ \textbar\ \ 
-    \href{https://linkedin.com/in/omarquilesgarcía}{\color{accent}linkedin.com/in/omarquilesgarcía}
+    \href{https://linkedin.com/in/omarquilesgarcia}{\color{accent}linkedin.com/in/omarquilesgarcia}
 \end{center}
 \vspace{2pt}
 
